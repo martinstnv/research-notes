@@ -14,7 +14,7 @@ copyright = "Martin Stoynov"
   author = "Martin Stoynov"
   description = "A Zettelkasten-style digital garden of evolving research notes."
   favicon = "favicon.ico"
-  avatar = "avatar.jpg"
+  avatar = "avatar.PNG"
 
 [[menu.main]]
   identifier = "tags"
