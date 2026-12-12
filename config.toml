@@ -16,6 +16,9 @@ copyright = "Martin Stoynov"
   favicon = "favicon.ico"
   avatar = "avatar.PNG"
 
+[params.style]
+  primaryColor = "#4883ae"
+
 [[menu.main]]
   identifier = "tags"
   name = "Tags"
