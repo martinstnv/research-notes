@@ -71,7 +71,7 @@ a[aria-describedby="footnote-label"]::after {
   cursor: pointer;
   /* 5 */
 
-  color: #57cc8a;
+  color: #4883ae;
   transition: color .35s;
   text-decoration: none;
 }
